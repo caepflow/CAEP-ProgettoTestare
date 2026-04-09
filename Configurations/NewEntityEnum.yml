@@ -1,0 +1,15 @@
+id: f8f5ab46-d89b-4753-a3fd-10a5f080493d
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    7d9f416c-11c4-446f-9709-ba1e960774c4:
+      x: 512.5
+      y: 67.5
+entityType: enum
+name: NewEntityEnum
+enumeratorList:
+- description: New Enum Identifier
+  name: Default
+description: Enum example

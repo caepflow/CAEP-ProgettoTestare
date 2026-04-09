@@ -1,0 +1,15 @@
+id: a0b459b9-cd64-4a7b-bf6b-eb47dd8824b7
+type: domain
+interactions:
+- targetId: 0ef882da-df18-45f8-b335-607d525ea130
+  type: scenario
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    1a62e6d2-7e46-408e-8dcc-f5847b7c8750:
+      x: 140
+      y: 419.5
+name: NewDomain
+description: Description for NewDomain
